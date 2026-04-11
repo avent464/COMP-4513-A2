@@ -182,6 +182,7 @@
     border-right-color: var(--border);
   }
 }
+<<<<<<< HEAD
 
 /* ----- Songs Page Layout ----- */
 
@@ -260,3 +261,5 @@ section {
 select {
   margin-bottom: 10px;
 }
+=======
+>>>>>>> fa1164d5e80a5e06d76058e644be22ba2f63bd68

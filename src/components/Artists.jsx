@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { useState } from 'react';
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
@@ -43,6 +44,22 @@ function Artists() {
       <h1>Artists</h1>
       {artistsDisplay}
     </main>
+=======
+import { useEffect, useState } from 'react';
+import { getArtists } from '../../../scripts/playlist-artist-router';
+
+function Artists() {
+  const [artists, setArtists] = useState([]);
+
+  useEffect(() => {
+    getArtists().then(setArtists);
+  }, []);
+
+  return (
+    <div>
+        <p> HI </p>
+    </div>
+>>>>>>> fa1164d5e80a5e06d76058e644be22ba2f63bd68
   );
 }
 

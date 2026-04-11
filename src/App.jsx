@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { useEffect } from 'react'
 import { Routes, Route } from 'react-router-dom';
 import { useState } from 'react';
@@ -30,11 +31,23 @@ function App() {
     localStorage.setItem('playlists', JSON.stringify(playlists));
   }, [playlists]);
 
+=======
+import { useState } from 'react'
+import { Routes, Route } from 'react-router-dom';
+import HeaderApp from './components/HeaderApp.jsx';
+import Home from './components/Home.jsx';
+import Artists from './components/Artists.jsx';
+import './App.css'
+
+
+function App() {
+>>>>>>> fa1164d5e80a5e06d76058e644be22ba2f63bd68
   return (
     <main>
       <HeaderApp />
       <div>
         <Routes>
+<<<<<<< HEAD
           <Route path="/" element={<Home/>} />
           <Route path="/artists" element={<Artists/>} />
           <Route path="/artist/:id" element={<SingleArtist />} />
@@ -45,6 +58,9 @@ function App() {
           <Route path="/playlists" element={<Playlists playlists={playlists} setPlaylists={setPlaylists} />} />
           <Route path="/about" element={<h1>About</h1>} />
           <Route path="/login" element={<h1>Login</h1>} />
+=======
+          <Route path="/" element={<Home />} />
+>>>>>>> fa1164d5e80a5e06d76058e644be22ba2f63bd68
            {/* TO BE IMPLEMENTED
           <Route path="/artists" element={<Artists />} />
           <Route path="/genres" element={<Genres />} />

@@ -1,22 +1,31 @@
 import { useParams } from 'react-router-dom';
+<<<<<<< HEAD
 // import { Link } from 'react-router-dom';
 // import { getArtistById } from '../../../scripts/playlist-artist-router';
 import { useState } from 'react';
 import { useEffect } from 'react';
 import supabase from '../lib/supabase';
 import SongList from './SongList.jsx';
+=======
+import { getArtistById } from '../../../scripts/playlist-artist-router';
+>>>>>>> fa1164d5e80a5e06d76058e644be22ba2f63bd68
 
 function SingleArtist() {
   const { id } = useParams();
   const [artist, setArtist] = useState(null);
+<<<<<<< HEAD
   const [songs, setSongs] = useState([]);
 
   /*
+=======
+
+>>>>>>> fa1164d5e80a5e06d76058e644be22ba2f63bd68
   useEffect(() => {
     getArtistById(id).then(setArtist);
   }, [id]);
 
   return <div>{artist?.artist_name}</div>;
+<<<<<<< HEAD
   */
 
   useEffect(() => {
@@ -85,6 +94,8 @@ function SingleArtist() {
       {songsDisplay}
     </main>
   );
+=======
+>>>>>>> fa1164d5e80a5e06d76058e644be22ba2f63bd68
 }
 
 export default SingleArtist;
